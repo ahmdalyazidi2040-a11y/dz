@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #0A0A0A;
+    --foreground: #F5F5F5;
+    
+    --card: #141414;
+    --card-foreground: #EDEDED;
+ 
+    --popover: #141414;
+    --popover-foreground: #EDEDED;
+ 
+    --primary: #D4AF37;
+    --primary-foreground: #000000;
+ 
+    --secondary: #252525;
+    --secondary-foreground: #D4AF37;
+ 
+    --muted: #252525;
+    --muted-foreground: #888888;
+ 
+    --accent: #D4AF37;
+    --accent-foreground: #000000;
+ 
+    --destructive: #7f1d1d;
+    --destructive-foreground: #fef2f2;
+
+    --border: #333333;
+    --input: #333333;
+    --ring: #D4AF37;
+  }
+}
+
+body {
+  @apply bg-background text-foreground;
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-black/40 backdrop-blur-lg border border-white/10;
+  }
+  
+  .glass-panel {
+    @apply bg-[#141414]/80 backdrop-blur-xl border border-white/5 shadow-2xl;
+  }
+
+  .text-glow {
+    text-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+  }
+}
